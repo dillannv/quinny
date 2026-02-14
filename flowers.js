@@ -79,7 +79,7 @@ function showLoveLetter() {
       <div class="love-letter-content">
         <div class="love-letter-note">
           <p>Heyyyyy quinn, j moet probably echt wonderen vn waar ik zoveel ovr j kan schrijven ma, i like u so much dat t basically impossible is om weinig t zeggen.
-Ik bn echt echt blij dat ik j hb ontmoet, wat 6 maanden geleden zou ik t nooit denken dat w zo close zoudn worden, you really have made my life so much better, die vrijdag avond toen jij m eerst appte was ik zo suprised, en nervous geworden ma sinds die dag spraken w zoveel en ik kreeg steeds een grotere en grotere crush op j, je betekent zoveel vr me.., ik appreciate alles dat vr m doet,  maybe denk j dat k bijna niets doet ma sinds de dag dat j in m leven bn gekomen hb j zoveel gedaan, J maakt me altijd blij, j geef m t gevoel dat ik een beter persoon moet worden nd im thankful for that, and for you, j smile en j dolphin acthige lach zijn echt m favorite dingens vnj, 
+Ik bn echt echt blij dat ik j hb ontmoet, wat 6 maanden geleden zou ik t nooit denken dat w zo close zoudn worden, you really have made my life so much better, die vrijdag avond toen jij m eerst appte was ik zo suprised, en nervous geworden ma sinds die dag spraken w zoveel en ik kreeg steeds een grotere en grotere crush op j, je betekent zoveel vr me.., ik appreciate alles dat j vr m doet,  maybe denk j dat j bijna niets doet ma sinds de dag dat j in m leven bn gekomen hb j zoveel gedaan, J maakt me altijd blij, j geef m t gevoel dat ik een beter persoon moet worden nd im thankful for that, and for you, j smile en j dolphin acthige lach zijn echt m favorite dingens vnj, 
 J bn altijd de laatse persoon in me hoofd voordat ik slaap en de eerste persoon aan wie ik denk, wnr iemand vraag wie m favoriete persoon is denk ik direkt aan je, soms at the most randomest times denk ik gwn aan je and vraag ik m af wat quinn doet, you mean everything to me quinn
 -dillan</p>
           <button class="close-letter-btn" onclick="closeLoveLetter()">Close</button>
@@ -118,4 +118,5 @@ function closeLoveLetter() {
       }
     }
   }, 50);
+
 }
